@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.viber/
+.DS_Store
